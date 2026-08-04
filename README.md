@@ -11,7 +11,7 @@ I'm **Aditi Sharma**, a B.Tech graduate from **NIT Silchar** with background in 
 
 | Repository | Link | Description | Stack |
 |------------|------|-------------|--------|
-| AI Mock Interview Platform | Coming Soon | Full-stack mock interview platform with authentication, interview sessions, AI-style evaluation, results, and interview history | React.js · Node.js · Express.js · PostgreSQL · JWT |
+| AI Mock Interview Platform | [View Repo](https://github.com/aditisharma6/AI-Mock-Interview-Platform) | Full-stack mock interview platform with authentication, interview sessions, AI-style evaluation, results, and interview history | React.js · Node.js · Express.js · PostgreSQL · JWT |
 | Real-Time Collaborative Code Editor | [View Repo](https://github.com/aditisharma6/Collaborative-Code-Editor) | Collaborative editor with rooms, shareable links, active users, and safe concurrent code synchronization | React.js · TypeScript · Node.js · Socket.IO · Yjs |
 
 ---
